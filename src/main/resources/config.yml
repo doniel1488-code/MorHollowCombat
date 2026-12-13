@@ -1,3 +1,12 @@
-combat-tag-seconds: 15
-logout-policy: combat-log
+# Продолжительность боевого тега в секундах (5..300).
+duration-seconds: 15
+
+# RESUME не наказывает за выход. REJOIN_DEATH требует отдельно проверенной
+# авторизации до обработки входа игрока Paper.
+logout-policy: RESUME
 verified-before-paper-join: false
+
+allowed-commands: []
+allowed-teleports: []
+excluded-worlds: []
+bossbar: true
