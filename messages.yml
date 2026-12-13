@@ -1,0 +1,19 @@
+# MorHollow | Game UI - MiniMessage, not legacy & color codes.
+# Named and hex colors must have closing tags. Dynamic values are plain text.
+# <seconds>, <time>, <uuid>, <pending> are placeholders where applicable.
+prefix: '<#FF6666><bold>Режим PvP</bold></#FF6666> <#666674>»</#666674> '
+start: '<#FFCF78>Активирован!</#FFCF78> <#DDDEE4>Команды перемещения заблокированы.</#DDDEE4>'
+finish: '<#76E0A1>Завершён!</#76E0A1> <#DDDEE4>Команды перемещения снова доступны.</#DDDEE4>'
+status-active: '<#DDDEE4>До завершения:</#DDDEE4> <#FFCF78><bold><seconds> сек.</bold></#FFCF78>'
+status-inactive: '<#76E0A1>Неактивен.</#76E0A1>'
+bossbar: '<#FF6666><bold>Режим PvP</bold></#FF6666> <#777783>•</#777783> <white><bold><time></bold></white>'
+blocked-command: '<#FF6666>Команда недоступна</#FF6666> <#777783>•</#777783> <#DDDEE4>PvP:</#DDDEE4> <#FFCF78><seconds> сек.</#FFCF78>'
+blocked-teleport: '<#FF6666>Телепортация запрещена</#FF6666> <#777783>•</#777783> <#DDDEE4>PvP:</#DDDEE4> <#FFCF78><seconds> сек.</#FFCF78>'
+penalty: '<#FF6666>Вы покинули сервер во время PvP. Применяется наказание.</#FF6666>'
+no-permission: '<#FF6666>Недостаточно прав.</#FF6666>'
+usage: '<#DDDEE4>Использование:</#DDDEE4> <#C99AFF>/combat status <white>ник|UUID</white></#C99AFF> <gray>или</gray> <#C99AFF>/combat clear <white>ник|UUID</white></#C99AFF>'
+not-found: '<#FF6666>Игрок не в сети.</#FF6666> <#DDDEE4>Укажите UUID.</#DDDEE4>'
+cleared-player: '<#76E0A1>Режим PvP снят администрацией.</#76E0A1>'
+cleared-admin: '<#76E0A1>Режим PvP и отложенное наказание сняты.</#76E0A1>'
+clear-error: '<#FF6666>Таймер снят, но не удалось удалить наказание. Проверьте лог.</#FF6666>'
+admin-status: '<gray>UUID:</gray> <white><uuid></white> <dark_gray>•</dark_gray> <gray>Таймер:</gray> <#FFCF78><seconds> сек.</#FFCF78> <dark_gray>•</dark_gray> <gray>Наказание:</gray> <white><pending></white>'
