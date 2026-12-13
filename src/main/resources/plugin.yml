@@ -1,0 +1,5 @@
+name: MorHollowCombat
+version: 0.1.2-alpha
+main: ru.morhollow.combat.MorHollowCombat
+api-version: '1.21.11'
+author: MorHollow
