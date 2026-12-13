@@ -136,8 +136,8 @@ public final class MorHollowCombat extends JavaPlugin implements Listener {
                throw new IOException("Invalid bundled messages.yml", var12);
             }
 
-            HashMap var5 = new HashMap();
-            HashMap var6 = new HashMap();
+            Map<String, String> var5 = new HashMap<>();
+            Map<String, String> var6 = new HashMap<>();
 
             for(String var8 : var4.getKeys(false)) {
                var5.put(var8, var4.getString(var8));
